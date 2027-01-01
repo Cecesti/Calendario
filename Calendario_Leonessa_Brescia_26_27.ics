@@ -155,11 +155,11 @@ DESCRIPTION:Giornata 15 - Serie B Nazionale 2026/27\nCronaca: https://www.leones
 END:VEVENT
 BEGIN:VEVENT
 UID:bf3483ab-8343-45c7-b765-8fe819778340@leonessabrescia.it
-SEQUENCE:0
+SEQUENCE:1
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Rome:20261230T203000
 DTEND;TZID=Europe/Rome:20261230T223000
-SUMMARY:LTC Group Sangiorgese Basket - A2A Leonessa Brescia
+SUMMARY:LTC Group Sangiorgese Basket - A2A Leonessa Brescia (77–74)
 LOCATION:PalaBertelli - San Giorgio su Legnano
 DESCRIPTION:Giornata 16 - Serie B Nazionale 2026/27
 END:VEVENT
