@@ -161,7 +161,7 @@ DTSTART;TZID=Europe/Rome:20261230T203000
 DTEND;TZID=Europe/Rome:20261230T223000
 SUMMARY:LTC Group Sangiorgese Basket - A2A Leonessa Brescia (77–74)
 LOCATION:PalaBertelli - San Giorgio su Legnano
-DESCRIPTION:Giornata 16 - Serie B Nazionale 2026/27
+DESCRIPTION:Giornata 16 - Serie B Nazionale 2026/27\nCronaca: https://www.leonessa-brescia.it/news/report-sangiorgese-brescia-serie-b-nazionale-2026-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:f5122755-ed23-4382-94ff-dd84a5e1e046@leonessabrescia.it
